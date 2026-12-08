@@ -1,4 +1,4 @@
-[Back to README](../README.md) · [Open the Excel workbook](../template/quote-turnaround-time-measurement-template.xlsx) · [Use the online calculator](https://configure.win/resources/quote-turnaround-time-calculator)
+[Back to README](../README.md) · [Open the Excel workbook](../template/quote-turnaround-time-measurement-template.xlsx) · [Use the online Quote Turnaround Time Calculator](https://configure.win/resources/quote-turnaround-time-calculator)
 
 # Methodology
 
