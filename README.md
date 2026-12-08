@@ -1,15 +1,13 @@
 # Quote Turnaround Time Calculator — Excel Measurement Template
 
-Measure how long complex B2B quotes take from initial request to customer-ready release, and separate active processing time from waiting, rework and post-approval release lag.
-
-This workbook accompanies the [Quote Turnaround Time Calculator by Configure to WIN](https://configure.win/resources/quote-turnaround-time-calculator), where you can enter the same fifteen time inputs online and analyse the composition of a quote cycle in your browser.
+Measure how long complex B2B quotes take from request to customer-ready release. Use milestone timestamps to track elapsed time across a sample of quotes, or use fifteen duration inputs to separate active work, waiting, rework and release lag.
 
 ## Get the tool
 
-- [Download the latest Excel release](../../releases/latest)
-- [Open the Excel workbook](template/quote-turnaround-time-measurement-template.xlsx)
-- [Use the online calculator](https://configure.win/resources/quote-turnaround-time-calculator)
-- [Read the measurement methodology](docs/methodology.md)
+- [Download the Excel quote turnaround time template](https://github.com/configure-to-win/quote-turnaround-time-calculator-excel/releases/latest)
+- [Preview the Excel workbook on GitHub](template/quote-turnaround-time-measurement-template.xlsx)
+- [Use the online Quote Turnaround Time Calculator](https://configure.win/resources/quote-turnaround-time-calculator)
+- [Read the quote turnaround time measurement methodology](docs/methodology.md)
 
 ## What this workbook measures
 
@@ -145,6 +143,14 @@ A high total turnaround time does not automatically reveal what should be improv
 
 Use these results to identify where additional process analysis is required. The workbook measures time; it does not determine the underlying organisational, policy, data or software cause automatically.
 
+## From measurement to improvement
+
+Investigate the cause of the largest measured delay before choosing what to change. The guide to [reducing quote turnaround time](https://configure.win/resources/how-to-reduce-quote-turnaround-time) explains what to check at each stage.
+
+- **Repeated price or margin calculations.** Explore [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) to see how your team can build reusable formulas from its own commercial data.
+- **Corrections during validation.** Explore [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to see how quote inputs and calculated results can be checked against your policies.
+- **Waiting for approval decisions.** Explore [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to see how quote data and calculated measures determine which exceptions need review and who should review them.
+
 ## Worked example
 
 The included worked example uses fictional data to demonstrate the measurement model. Its calculated result is:
@@ -193,6 +199,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-Configure to WIN develops tools and software for B2B quote control, pricing governance, commercial calculation and approval management.
+[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Learn more at [Configure to WIN](https://configure.win/).
+Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
