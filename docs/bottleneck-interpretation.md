@@ -1,4 +1,4 @@
-[Back to README](../README.md) · [Open the Excel workbook](../template/quote-turnaround-time-measurement-template.xlsx) · [Use the online calculator](https://configuretowin.com/resources/quote-turnaround-time-calculator)
+[Back to README](../README.md) · [Open the Excel workbook](../template/quote-turnaround-time-measurement-template.xlsx) · [Use the online quote turnaround time calculator](https://configuretowin.com/resources/quote-turnaround-time-calculator)
 
 # Bottleneck interpretation
 
