@@ -30,7 +30,7 @@ License and indicate whether changes were made.
 The following attribution is preferred:
 
 > Quote Turnaround Time Measurement Template by Configure to WIN  
-> https://configure.win/resources/quote-turnaround-time-calculator  
+> https://configuretowin.com/resources/quote-turnaround-time-calculator  
 > Licensed under CC BY 4.0.
 
 This preferred format is provided for convenience. Attribution may be provided
