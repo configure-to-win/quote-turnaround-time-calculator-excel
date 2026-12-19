@@ -6,7 +6,7 @@ Measure how long complex B2B quotes take from request to customer-ready release.
 
 - [Download the Excel quote turnaround time template](https://github.com/configure-to-win/quote-turnaround-time-calculator-excel/releases/latest)
 - [Preview the Excel workbook on GitHub](template/quote-turnaround-time-measurement-template.xlsx)
-- [Use the online Quote Turnaround Time Calculator](https://configure.win/resources/quote-turnaround-time-calculator)
+- [Use the online Quote Turnaround Time Calculator](https://configuretowin.com/resources/quote-turnaround-time-calculator)
 - [Read the quote turnaround time measurement methodology](docs/methodology.md)
 
 ## What this workbook measures
@@ -145,11 +145,11 @@ Use these results to identify where additional process analysis is required. The
 
 ## From measurement to improvement
 
-Investigate the cause of the largest measured delay before choosing what to change. The guide to [reducing quote turnaround time](https://configure.win/resources/how-to-reduce-quote-turnaround-time) explains what to check at each stage.
+Investigate the cause of the largest measured delay before choosing what to change. The guide to [reducing quote turnaround time](https://configuretowin.com/resources/how-to-reduce-quote-turnaround-time) explains what to check at each stage.
 
-- **Repeated price or margin calculations.** Explore [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) to see how your team can build reusable formulas from its own commercial data.
-- **Corrections during validation.** Explore [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to see how quote inputs and calculated results can be checked against your policies.
-- **Waiting for approval decisions.** Explore [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to see how quote data and calculated measures determine which exceptions need review and who should review them.
+- **Repeated price or margin calculations.** Explore [custom pricing calculations](https://configuretowin.com/custom-cpq-pricing-calculations) to see how your team can build reusable formulas from its own commercial data.
+- **Corrections during validation.** Explore [configurable quote validation rules](https://configuretowin.com/configurable-cpq-quote-validation-rules) to see how quote inputs and calculated results can be checked against your policies.
+- **Waiting for approval decisions.** Explore [configurable quote approval rules](https://configuretowin.com/configurable-cpq-quote-approval-rules) to see how quote data and calculated measures determine which exceptions need review and who should review them.
 
 ## Worked example
 
@@ -199,6 +199,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+[Configure to WIN](https://configuretowin.com/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
+Explore [configurable CPQ for complex B2B pricing](https://configuretowin.com/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
